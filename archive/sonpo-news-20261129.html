@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>損害保険ニュースまとめ</title>
+<style>
+:root{--navy:#1a5276;--c-seido:#2471a3;--c-kakusha:#1e8449;--c-saigai:#c0392b;--c-shijo:#7d3c98;--c-dairiten:#b7770d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;background:#f6f8fa;color:#2c3e50;line-height:1.6}
+.wrap{max-width:800px;margin:0 auto;padding:20px 16px}
+header{background:linear-gradient(135deg,#1a5276,#2980b9);color:#fff;border-radius:12px;padding:16px 22px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+header h1{font-size:1.4em;letter-spacing:.04em}
+header .sub{font-size:.85em;opacity:.9}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:2px solid #fff;display:none}
+article{background:#fff;border-radius:10px;padding:12px 16px;margin-bottom:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);border-left:6px solid var(--c-seido)}
+article.saigai{border-left-color:var(--c-saigai)}
+article.kakusha{border-left-color:var(--c-kakusha)}
+article.shijo{border-left-color:var(--c-shijo)}
+article.dairiten{border-left-color:var(--c-dairiten)}
+.cat{display:inline-block;font-size:.72em;font-weight:bold;color:#fff;background:var(--c-seido);border-radius:20px;padding:2px 12px;margin-right:6px;vertical-align:middle}
+.saigai .cat{background:var(--c-saigai)}
+.kakusha .cat{background:var(--c-kakusha)}
+.shijo .cat{background:var(--c-shijo)}
+.dairiten .cat{background:var(--c-dairiten)}
+h2{font-size:1em;display:inline;vertical-align:middle}
+.icon{margin-right:4px}
+.src{font-size:.75em;color:#7f8c8d;margin-left:4px}
+p.sum{margin-top:5px;font-size:.88em}
+p.impact{margin-top:5px;font-size:.85em;background:#fef9e7;border-radius:6px;padding:3px 10px}
+p.impact::before{content:"💡 代理店実務への影響: ";font-weight:bold}
+footer{margin-top:14px;border-top:2px solid var(--navy);padding-top:8px;font-size:.8em;color:#555}
+footer ul{margin:4px 0 6px 1.2em}
+a{color:#1a5ca8}
+.note{font-size:.75em;color:#888}
+.backnumber{margin-top:8px;font-size:.8em}
+@media print{
+ @page{size:A4;margin:10mm}
+ body{background:#fff;font-size:9pt}
+ .wrap{max-width:none;padding:0}
+ header{border-radius:6px;padding:8px 14px;margin-bottom:8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ header h1{font-size:1.15em}
+ article{box-shadow:none;border:1px solid #ddd;border-left-width:5px;padding:5px 10px;margin-bottom:5px;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ p.sum{font-size:8.5pt}
+ p.impact{font-size:8pt}
+ a{color:#222;text-decoration:none}
+ .backnumber{display:none}
+ footer{margin-top:8px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div>
+    <h1>📰 損害保険ニュースまとめ</h1>
+    <div class="sub">2026年11月29日(日)発行|毎朝6時更新・損保実務に効くニュースをA4一枚で</div>
+  </div>
+  <img class="avatar" src="img/editor.jpg" alt="編集人" onload="this.style.display='block'" onerror="this.remove()">
+</header>
+
+<article class="saigai">
+  <span class="cat">災害</span><h2><span class="icon">🌧️</span>【波浪警報】東京都・八丈町、青ヶ島村に発表 21:27時点</h2><span class="src">au Webポータル 2026/11/28</span>
+</article>
+
+<article class="kakusha">
+  <span class="cat">各社</span><h2><span class="icon">🏢</span>【米ドル円】東京海上アセットマネジメントが振り返る…11月第4週の「世界経済」の動き</h2><span class="src">ゴールドオンライン 2026/11/29</span>
+</article>
+
+<article>
+  <span class="cat">制度</span><h2><span class="icon">🏛️</span>金融庁、ノンバンクの監視強める 貸金業法に新規定を検討</h2><span class="src">ニッキンONLINE 2026/11/29</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>変額保険とは 運用成績で保険金変動、元本割れリスクも</h2><span class="src">日本経済新聞 2026/11/29</span>
+</article>
+
+<article class="kakusha">
+  <span class="cat">各社</span><h2><span class="icon">🏢</span>Private AI、三菱UFJ銀行・ソフトバンク・東京海上ホールディングスを迎え「Private AI Executive Forum Tokyo 2026」を開催</h2><span class="src">Excite エキサイト 2026/11/29</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>タマホーム、保険金不正で特別調査委 6月に上がった120件の疑いはどこへ</h2><span class="src">coki 2026/11/28</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>シーズン序盤、外人交替という超強手を置いたVリーグ男子部最下位KB損害保険、その過程は何か気まずさが残る。</h2><span class="src">매일경제 2026/11/28</span>
+</article>
+
+<footer>
+  <strong>出典一覧</strong>
+  <ul>
+    <li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE10SDdMRjJIRFBobTVDVDZoR29lbWVFZzY4TndKN3lFajZkeW4ycXZ3eUpJNl9xQ2J4SkxNZlRDWXNHME9JTEF3cmVHLW9jMi03LXRfSXhjbWpCVWdXYUkyUzhKZGlVSExsZXlCODhR?oc=5">【波浪警報】東京都・八丈町、青ヶ島村に発表 21:27時点(au Webポータル 2026/11/28)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE43d3oySzRJZUJ1YlU0NExXdEpMY3EzaXlGTnNJWGJtMS1fdWJnRThQMEtEc1YxRENjbU1reFJHcFliOFFfQXhIblk2anl4MHB4cHc?oc=5">【米ドル円】東京海上アセットマネジメントが振り返る…11月第4週の「世界経済」の動き(ゴールドオンライン 2026/11/29)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LUzVva21yUWl4UVlVQ2luRjg5ak05dzlOX0VMQXl5YkhDWUpqOUZheTBLNkdrTUNvc1ZmRGd0cnphTnpzcFhpMWVrUVRWYUVMWXpwOXpn?oc=5">金融庁、ノンバンクの監視強める 貸金業法に新規定を検討(ニッキンONLINE 2026/11/29)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFA4SDlfMEtuLUptblhxZkhUNWtOSV9sNGxmbzBjLUxGaFlFbHBUNlBLcUw3MGtEazV5eWl3cjJNTE9ELS1OUHFpTjNFclVCUUJoZjJKQ21GYVRjZGRET1dMcGJuQlYxc3N0STZHNQ?oc=5">変額保険とは 運用成績で保険金変動、元本割れリスクも(日本経済新聞 2026/11/29)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE11YUJnMi11eVRfdnZ2UkJqaXNFaFFYb25HOE9JQVBmYmpSZ3NYcXF2TnBZUFBsZVRmcXVsV01HU3Z2UXNnUjJpUHpZeWdPU0JjYjBwOXNtMHVGTm5yT1hqS0xwWGVIODdPSjZkQ04yVEx1ZkE?oc=5">Private AI、三菱UFJ銀行・ソフトバンク・東京海上ホールディングスを迎え「Private AI Executive Forum Tokyo 2026」を開催(Excite エキサイト 2026/11/29)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FeDFoUUJpVW1ob3hOdU0wYlpoMjRENFh2TlRNUHNLNzVaaktIb0RvaFlaWkcyMGVPS05fb0U1bEp2Y1BZNXIzcnprOFhtUQ?oc=5">タマホーム、保険金不正で特別調査委 6月に上がった120件の疑いはどこへ(coki 2026/11/28)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hNVJ0alZkcFc1Z3pteHl0N2JCUndZaVFyVkFXaU1OemhoRnBWWVBaTWoyeHRuNzBqclp3OTRRSjFDSEZ0WGp1TDRDeWVaU1Ex?oc=5">シーズン序盤、外人交替という超強手を置いたVリーグ男子部最下位KB損害保険、その過程は何か気まずさが残る。(매일경제 2026/11/28)</a></li>
+  </ul>
+  <p class="note">本ページは公開情報の自動収集・要約です。詳細は各出典をご確認ください。</p>
+  <div class="backnumber"><strong>バックナンバー</strong>
+    <ul>
+      <li><a href="sonpo-news-20261129.html">2026年11月29日号</a></li>
+      <li><a href="sonpo-news-20261128.html">2026年11月28日号</a></li>
+      <li><a href="sonpo-news-20261127.html">2026年11月27日号</a></li>
+      <li><a href="sonpo-news-20261126.html">2026年11月26日号</a></li>
+      <li><a href="sonpo-news-20261125.html">2026年11月25日号</a></li>
+      <li><a href="sonpo-news-20261124.html">2026年11月24日号</a></li>
+      <li><a href="sonpo-news-20261123.html">2026年11月23日号</a></li>
+      <li><a href="sonpo-news-20261122.html">2026年11月22日号</a></li>
+      <li><a href="sonpo-news-20261121.html">2026年11月21日号</a></li>
+      <li><a href="sonpo-news-20261120.html">2026年11月20日号</a></li>
+      <li><a href="sonpo-news-20261119.html">2026年11月19日号</a></li>
+      <li><a href="sonpo-news-20261118.html">2026年11月18日号</a></li>
+      <li><a href="sonpo-news-20261117.html">2026年11月17日号</a></li>
+      <li><a href="sonpo-news-20261116.html">2026年11月16日号</a></li>
+    </ul>
+  </div>
+  <p style="text-align:center;font-size:.85em;margin-top:10px;color:#7f8c8d"><a href="mailto:s-tsuji@universal-life.co.jp" style="color:#7f8c8d;text-decoration:none">大阪ＡＩ支社</a></p>
+</footer>
+
+</div>
+</body>
+</html>
