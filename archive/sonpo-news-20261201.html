@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>損害保険ニュースまとめ</title>
+<style>
+:root{--navy:#1a5276;--c-seido:#2471a3;--c-kakusha:#1e8449;--c-saigai:#c0392b;--c-shijo:#7d3c98;--c-dairiten:#b7770d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;background:#f6f8fa;color:#2c3e50;line-height:1.6}
+.wrap{max-width:800px;margin:0 auto;padding:20px 16px}
+header{background:linear-gradient(135deg,#1a5276,#2980b9);color:#fff;border-radius:12px;padding:16px 22px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+header h1{font-size:1.4em;letter-spacing:.04em}
+header .sub{font-size:.85em;opacity:.9}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:2px solid #fff;display:none}
+article{background:#fff;border-radius:10px;padding:12px 16px;margin-bottom:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);border-left:6px solid var(--c-seido)}
+article.saigai{border-left-color:var(--c-saigai)}
+article.kakusha{border-left-color:var(--c-kakusha)}
+article.shijo{border-left-color:var(--c-shijo)}
+article.dairiten{border-left-color:var(--c-dairiten)}
+.cat{display:inline-block;font-size:.72em;font-weight:bold;color:#fff;background:var(--c-seido);border-radius:20px;padding:2px 12px;margin-right:6px;vertical-align:middle}
+.saigai .cat{background:var(--c-saigai)}
+.kakusha .cat{background:var(--c-kakusha)}
+.shijo .cat{background:var(--c-shijo)}
+.dairiten .cat{background:var(--c-dairiten)}
+h2{font-size:1em;display:inline;vertical-align:middle}
+.icon{margin-right:4px}
+.src{font-size:.75em;color:#7f8c8d;margin-left:4px}
+p.sum{margin-top:5px;font-size:.88em}
+p.impact{margin-top:5px;font-size:.85em;background:#fef9e7;border-radius:6px;padding:3px 10px}
+p.impact::before{content:"💡 代理店実務への影響: ";font-weight:bold}
+footer{margin-top:14px;border-top:2px solid var(--navy);padding-top:8px;font-size:.8em;color:#555}
+footer ul{margin:4px 0 6px 1.2em}
+a{color:#1a5ca8}
+.note{font-size:.75em;color:#888}
+.backnumber{margin-top:8px;font-size:.8em}
+@media print{
+ @page{size:A4;margin:10mm}
+ body{background:#fff;font-size:9pt}
+ .wrap{max-width:none;padding:0}
+ header{border-radius:6px;padding:8px 14px;margin-bottom:8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ header h1{font-size:1.15em}
+ article{box-shadow:none;border:1px solid #ddd;border-left-width:5px;padding:5px 10px;margin-bottom:5px;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ p.sum{font-size:8.5pt}
+ p.impact{font-size:8pt}
+ a{color:#222;text-decoration:none}
+ .backnumber{display:none}
+ footer{margin-top:8px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div>
+    <h1>📰 損害保険ニュースまとめ</h1>
+    <div class="sub">2026年12月1日(火)発行|毎朝6時更新・損保実務に効くニュースをA4一枚で</div>
+  </div>
+  <img class="avatar" src="img/editor.jpg" alt="編集人" onload="this.style.display='block'" onerror="this.remove()">
+</header>
+
+<article class="saigai">
+  <span class="cat">災害</span><h2><span class="icon">🌧️</span>「首都圏直下地震」への警戒が必要だ 求められる観測研究の強化 一筆多論 論説委員・長内洋介</h2><span class="src">産経ニュース 2026/12/01</span>
+</article>
+
+<article class="kakusha">
+  <span class="cat">各社</span><h2><span class="icon">🏢</span>高齢者が安心して運転を続けるには? 三井住友海上、岡山のセミナーで伝えた駐車場の事故を防ぐ「ひと手間」</h2><span class="src">マイナビニュース 2026/12/01</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">料率</span><h2><span class="icon">📊</span>損保ジャパンの自動車保険、2027年1月から保険料水準を引き上げ。車両保険の自己負担3万円・7万円・15万円は選べなくなる</h2><span class="src">Yahoo!ニュース 2026/12/01</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>プレスリリース：au損保、カカクコム・インシュアランスと自転車保険を共同開発 月払220円からの「レスQサイクル 価格.com保険限定プラン」を提供開始（PR TIMES）</h2><span class="src">毎日新聞 2026/12/01</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>片山金融相 プルデンシャル生命の業務改善計画「内容を精査」</h2><span class="src">NHKニュース 2026/12/01</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>【au損保×あさひ】ケガの補償から故障自転車の搬送までカバーするオリジナル自転車保険「サイクルパートナープラス」登場</h2><span class="src">MOTA 2026/12/01</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>通院補償＆50km無料搬送付き！au損保との新自転車保険「サイクルパートナープラス」月440円から｜あさひ</h2><span class="src">FUNQ 2026/12/01</span>
+</article>
+
+<footer>
+  <strong>出典一覧</strong>
+  <ul>
+    <li><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE53U25icmRlNkI2Vy10VG9Yb3cwTE05MUJHaU1HLVJSM01UZFRwQnE2dXB4OVhGeDBsVDNtcms2ZGY1VWM4Y0JaRWxNbWtKUEpWbE1pR2Q3M3Fud0ViNjZNQVBkYlZWTWhvZVQ5VUYwOXJlOGNodVE?oc=5">「首都圏直下地震」への警戒が必要だ 求められる観測研究の強化 一筆多論 論説委員・長内洋介(産経ニュース 2026/12/01)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4QXRLZmFUT1JlMDdoSDkwTlJBSG5iRF93bWJWTG9kVlNnREZ6Smg3cS1RcEllenhTSnJXU290S1cxNkU1SS0xSVpwNmJsc3FaM0dGc29ONHd2UUVF?oc=5">高齢者が安心して運転を続けるには? 三井住友海上、岡山のセミナーで伝えた駐車場の事故を防ぐ「ひと手間」(マイナビニュース 2026/12/01)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9EZnBTamtKeGhVQ1ktUFhiY3BmUVBMelVpRllwdWxRSXJoQURaRTl5dmNqcFNHZ3lOTTB5TXpVcXQySDh5Q0ktWXZNS3dWaEdZcHp2aGpUZF9XWFRubTNTNl9EVXJ1Zk9NYkRsVzFNcjlMRE1SeUVoWXBfa29XSm8?oc=5">損保ジャパンの自動車保険、2027年1月から保険料水準を引き上げ。車両保険の自己負担3万円・7万円・15万円は選べなくなる(Yahoo!ニュース 2026/12/01)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mZ2FxTEhyVnd1WW5iN1NLWVRuZE13OHRVdXlTcVlYRFRmbWphSWZnWWVNSnEySWMwRGNULXQ3bG1RekZfeFdBTkhISjNrTFktWnNNVHl6V3VvTU9TZ1JKNVZGU19LNzBl?oc=5">プレスリリース：au損保、カカクコム・インシュアランスと自転車保険を共同開発 月払220円からの「レスQサイクル 価格.com保険限定プラン」を提供開始（PR TIMES）(毎日新聞 2026/12/01)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pNHNhbXVLMjRLQWpvckdYNlpjYVRmbXVuenhIUmphWVBRU3RVZ0ZvSDB6WUVOYzU1eUMtOTRvVmo0SWRXUWF2QUlUbWpJZmRnSk9hQ3BoMFliX25LbFhz?oc=5">片山金融相 プルデンシャル生命の業務改善計画「内容を精査」(NHKニュース 2026/12/01)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTFBvdEd0TWlvYWN5bGdCUk1lRVhYcWZoNWo4VmIyQ3NNNTE2THJyZ0RRclViRHllVHlUNHRaLTQ5LVZwemp1SS1nTmdn?oc=5">【au損保×あさひ】ケガの補償から故障自転車の搬送までカバーするオリジナル自転車保険「サイクルパートナープラス」登場(MOTA 2026/12/01)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pZDhMLUI3N1VlMUFwTkUxd3Nadk9pRUpXckhuNkloeVh4bVJTNGdTNTR3MmJfcVdlekw1VFN6bTVjMWNuRHpicEQ0TXZLc0dkTV9lYmR4a0dreVJyekE?oc=5">通院補償＆50km無料搬送付き！au損保との新自転車保険「サイクルパートナープラス」月440円から｜あさひ(FUNQ 2026/12/01)</a></li>
+  </ul>
+  <p class="note">本ページは公開情報の自動収集・要約です。詳細は各出典をご確認ください。</p>
+  <div class="backnumber"><strong>バックナンバー</strong>
+    <ul>
+      <li><a href="sonpo-news-20261201.html">2026年12月1日号</a></li>
+      <li><a href="sonpo-news-20261130.html">2026年11月30日号</a></li>
+      <li><a href="sonpo-news-20261129.html">2026年11月29日号</a></li>
+      <li><a href="sonpo-news-20261128.html">2026年11月28日号</a></li>
+      <li><a href="sonpo-news-20261127.html">2026年11月27日号</a></li>
+      <li><a href="sonpo-news-20261126.html">2026年11月26日号</a></li>
+      <li><a href="sonpo-news-20261125.html">2026年11月25日号</a></li>
+      <li><a href="sonpo-news-20261124.html">2026年11月24日号</a></li>
+      <li><a href="sonpo-news-20261123.html">2026年11月23日号</a></li>
+      <li><a href="sonpo-news-20261122.html">2026年11月22日号</a></li>
+      <li><a href="sonpo-news-20261121.html">2026年11月21日号</a></li>
+      <li><a href="sonpo-news-20261120.html">2026年11月20日号</a></li>
+      <li><a href="sonpo-news-20261119.html">2026年11月19日号</a></li>
+      <li><a href="sonpo-news-20261118.html">2026年11月18日号</a></li>
+    </ul>
+  </div>
+  <p style="text-align:center;font-size:.85em;margin-top:10px;color:#7f8c8d"><a href="mailto:s-tsuji@universal-life.co.jp" style="color:#7f8c8d;text-decoration:none">大阪ＡＩ支社</a></p>
+</footer>
+
+</div>
+</body>
+</html>
