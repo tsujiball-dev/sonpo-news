@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>損害保険ニュースまとめ</title>
+<style>
+:root{--navy:#1a5276;--c-seido:#2471a3;--c-kakusha:#1e8449;--c-saigai:#c0392b;--c-shijo:#7d3c98;--c-dairiten:#b7770d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;background:#f6f8fa;color:#2c3e50;line-height:1.6}
+.wrap{max-width:800px;margin:0 auto;padding:20px 16px}
+header{background:linear-gradient(135deg,#1a5276,#2980b9);color:#fff;border-radius:12px;padding:16px 22px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+header h1{font-size:1.4em;letter-spacing:.04em}
+header .sub{font-size:.85em;opacity:.9}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:2px solid #fff;display:none}
+article{background:#fff;border-radius:10px;padding:12px 16px;margin-bottom:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);border-left:6px solid var(--c-seido)}
+article.saigai{border-left-color:var(--c-saigai)}
+article.kakusha{border-left-color:var(--c-kakusha)}
+article.shijo{border-left-color:var(--c-shijo)}
+article.dairiten{border-left-color:var(--c-dairiten)}
+.cat{display:inline-block;font-size:.72em;font-weight:bold;color:#fff;background:var(--c-seido);border-radius:20px;padding:2px 12px;margin-right:6px;vertical-align:middle}
+.saigai .cat{background:var(--c-saigai)}
+.kakusha .cat{background:var(--c-kakusha)}
+.shijo .cat{background:var(--c-shijo)}
+.dairiten .cat{background:var(--c-dairiten)}
+h2{font-size:1em;display:inline;vertical-align:middle}
+.icon{margin-right:4px}
+.src{font-size:.75em;color:#7f8c8d;margin-left:4px}
+p.sum{margin-top:5px;font-size:.88em}
+p.impact{margin-top:5px;font-size:.85em;background:#fef9e7;border-radius:6px;padding:3px 10px}
+p.impact::before{content:"💡 代理店実務への影響: ";font-weight:bold}
+footer{margin-top:14px;border-top:2px solid var(--navy);padding-top:8px;font-size:.8em;color:#555}
+footer ul{margin:4px 0 6px 1.2em}
+a{color:#1a5ca8}
+.note{font-size:.75em;color:#888}
+.backnumber{margin-top:8px;font-size:.8em}
+@media print{
+ @page{size:A4;margin:10mm}
+ body{background:#fff;font-size:9pt}
+ .wrap{max-width:none;padding:0}
+ header{border-radius:6px;padding:8px 14px;margin-bottom:8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ header h1{font-size:1.15em}
+ article{box-shadow:none;border:1px solid #ddd;border-left-width:5px;padding:5px 10px;margin-bottom:5px;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ p.sum{font-size:8.5pt}
+ p.impact{font-size:8pt}
+ a{color:#222;text-decoration:none}
+ .backnumber{display:none}
+ footer{margin-top:8px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div>
+    <h1>📰 損害保険ニュースまとめ</h1>
+    <div class="sub">2026年12月5日(土)発行|毎朝6時更新・損保実務に効くニュースをA4一枚で</div>
+  </div>
+  <img class="avatar" src="img/editor.jpg" alt="編集人" onload="this.style.display='block'" onerror="this.remove()">
+</header>
+
+<article class="saigai">
+  <span class="cat">災害</span><h2><span class="icon">🌧️</span>【気象情報】北陸地方 6日（日）にかけて「警報級の大雨」のおそれ…富山・石川で24時間に最大 80ミリ予想、前線上の低気圧が接近、大気の状態が不安定（チューリップテレビ）</h2><span class="src">Yahoo!ニュース 2026/12/05</span>
+</article>
+
+<article class="saigai">
+  <span class="cat">災害</span><h2><span class="icon">🌧️</span>この先、西～東日本付近に前線が停滞 大雨に注意・警戒が必要な所も</h2><span class="src">千葉テレビ放送 2026/12/05</span>
+</article>
+
+<article class="saigai">
+  <span class="cat">災害</span><h2><span class="icon">🌧️</span>明日6日～8日は九州北部～北陸で警報級の大雨 総雨量が200ミリ超の所も(気象予報士 牧 良幸 2026年12月05日)</h2><span class="src">tenki.jp 2026/12/05</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>青森県弘前市で「ペットと備える防災学習会」開催。ペット同室専用避難所訓練を第一アイペット損保が産官学連携で協力</h2><span class="src">STRAIGHT PRESS 2026/12/05</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>【自動車保険の弁護士費用特約】もらい事故は自分の保険会社が「示談交渉できない」弁護士費用保険の販売は2659万件に！</h2><span class="src">LIMO | くらしとお金の経済メディア 2026/12/05</span>
+</article>
+
+<article class="kakusha">
+  <span class="cat">各社</span><h2><span class="icon">🏢</span>東京海上･宇宙関連株式ファンド(為替ヘッジなし)【49311189】：基準価格・投資信託情報</h2><span class="src">Yahoo!ファイナンス 2026/12/05</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>昔は｢現場は女性､管理職は男性｣だったが…生保･損保の女性役員2人が語る｢業界の女性活躍｣の今</h2><span class="src">東洋経済オンライン 2026/12/05</span>
+</article>
+
+<footer>
+  <strong>出典一覧</strong>
+  <ul>
+    <li><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWp1MDZkYVh0OWJCY1Z6VXR6UFhJRG1xaF9xU05MMkNmeV9jWTBDY3I5TjZfNUxLOVZjamh0UnRQZkdmRVBHcFhGcFo2SzluNDV5YlFoRzh1dHRmc3VuZ0ZTNW00c3BuUjVGQm5vUUZyLXRscV9xUEd5eXFydmRKLU95YlZyTzgxZ2piZ0lB?oc=5">【気象情報】北陸地方 6日（日）にかけて「警報級の大雨」のおそれ…富山・石川で24時間に最大 80ミリ予想、前線上の低気圧が接近、大気の状態が不安定（チューリップテレビ）(Yahoo!ニュース 2026/12/05)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9keEpILVJiUjBTUTNGbWhzRlU4NVJJUW5BUWlyRERUQmlvZzhRajRFYVQwOF9wZ3czenNUQ3ZfaXFkWWdITEJaR1RsMk44LWJ2MjZabXQ3TU9zaWR3Z3Vr?oc=5">この先、西～東日本付近に前線が停滞 大雨に注意・警戒が必要な所も(千葉テレビ放送 2026/12/05)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HYmZYQjlUMkQ4QmhKYW9lb0NpOVIwNHhNTkxiUFlNbEk4X19kMnhWYzBaWVJPVHlRSV83Wlhocnpha25mV3VEdXZwMXlxaWhsMGR5cFJ1YS1VazBOTGg1ZjFXcWZNVjQ?oc=5">明日6日～8日は九州北部～北陸で警報級の大雨 総雨量が200ミリ超の所も(気象予報士 牧 良幸 2026年12月05日)(tenki.jp 2026/12/05)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FaGdyclplZS0tQ01XQXVQbEdyQ1pudkMwajJjeFpGV1hiUUktUmh0b2QxU1pfbW9rVWZ1Zk1hb1FCWF8zbS1qOGJpWUVHSGpsal9Z?oc=5">青森県弘前市で「ペットと備える防災学習会」開催。ペット同室専用避難所訓練を第一アイペット損保が産官学連携で協力(STRAIGHT PRESS 2026/12/05)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UTUR3ZWFhbnY5UzJYTzFfZ1BpTVhvT3pxd1phVXR1bURlSGhtYVRmMmJmNUItbGxiTG56eE5aVndZdUswNVNRNGpGSDg?oc=5">【自動車保険の弁護士費用特約】もらい事故は自分の保険会社が「示談交渉できない」弁護士費用保険の販売は2659万件に！(LIMO | くらしとお金の経済メディア 2026/12/05)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nM1RKRURfQk5lNkRseTViaG1CQkphMjV4ZHJrZlg4QVQyV1VDdTJ2S2NOeThsUFFZQWpkckZvRWxBWVBsdllNRWRlT1VJOFNIaVRmYg?oc=5">東京海上･宇宙関連株式ファンド(為替ヘッジなし)【49311189】：基準価格・投資信託情報(Yahoo!ファイナンス 2026/12/05)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE16bUd3VzNSY1hCSk9ibEUwVG9MeUVOeVVSd3d2aU5fR0FmR2ZHSmhNUlNvY201S3RjWXVTZjZlQjlrWTQzT3lJY3pLYUFEdUlLR0IzR1ZtVGJsT2hnb0hJ?oc=5">昔は｢現場は女性､管理職は男性｣だったが…生保･損保の女性役員2人が語る｢業界の女性活躍｣の今(東洋経済オンライン 2026/12/05)</a></li>
+  </ul>
+  <p class="note">本ページは公開情報の自動収集・要約です。詳細は各出典をご確認ください。</p>
+  <div class="backnumber"><strong>バックナンバー</strong>
+    <ul>
+      <li><a href="sonpo-news-20261205.html">2026年12月5日号</a></li>
+      <li><a href="sonpo-news-20261204.html">2026年12月4日号</a></li>
+      <li><a href="sonpo-news-20261203.html">2026年12月3日号</a></li>
+      <li><a href="sonpo-news-20261201.html">2026年12月1日号</a></li>
+      <li><a href="sonpo-news-20261130.html">2026年11月30日号</a></li>
+      <li><a href="sonpo-news-20261129.html">2026年11月29日号</a></li>
+      <li><a href="sonpo-news-20261128.html">2026年11月28日号</a></li>
+      <li><a href="sonpo-news-20261127.html">2026年11月27日号</a></li>
+      <li><a href="sonpo-news-20261126.html">2026年11月26日号</a></li>
+      <li><a href="sonpo-news-20261125.html">2026年11月25日号</a></li>
+      <li><a href="sonpo-news-20261124.html">2026年11月24日号</a></li>
+      <li><a href="sonpo-news-20261123.html">2026年11月23日号</a></li>
+      <li><a href="sonpo-news-20261122.html">2026年11月22日号</a></li>
+      <li><a href="sonpo-news-20261121.html">2026年11月21日号</a></li>
+    </ul>
+  </div>
+  <p style="text-align:center;font-size:.85em;margin-top:10px;color:#7f8c8d"><a href="mailto:s-tsuji@universal-life.co.jp" style="color:#7f8c8d;text-decoration:none">大阪ＡＩ支社</a></p>
+</footer>
+
+</div>
+</body>
+</html>
