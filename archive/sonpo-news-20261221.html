@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>損害保険ニュースまとめ</title>
+<style>
+:root{--navy:#1a5276;--c-seido:#2471a3;--c-kakusha:#1e8449;--c-saigai:#c0392b;--c-shijo:#7d3c98;--c-dairiten:#b7770d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;background:#f6f8fa;color:#2c3e50;line-height:1.6}
+.wrap{max-width:800px;margin:0 auto;padding:20px 16px}
+header{background:linear-gradient(135deg,#1a5276,#2980b9);color:#fff;border-radius:12px;padding:16px 22px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+header h1{font-size:1.4em;letter-spacing:.04em}
+header .sub{font-size:.85em;opacity:.9}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:2px solid #fff;display:none}
+article{background:#fff;border-radius:10px;padding:12px 16px;margin-bottom:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);border-left:6px solid var(--c-seido)}
+article.saigai{border-left-color:var(--c-saigai)}
+article.kakusha{border-left-color:var(--c-kakusha)}
+article.shijo{border-left-color:var(--c-shijo)}
+article.dairiten{border-left-color:var(--c-dairiten)}
+.cat{display:inline-block;font-size:.72em;font-weight:bold;color:#fff;background:var(--c-seido);border-radius:20px;padding:2px 12px;margin-right:6px;vertical-align:middle}
+.saigai .cat{background:var(--c-saigai)}
+.kakusha .cat{background:var(--c-kakusha)}
+.shijo .cat{background:var(--c-shijo)}
+.dairiten .cat{background:var(--c-dairiten)}
+h2{font-size:1em;display:inline;vertical-align:middle}
+.icon{margin-right:4px}
+.src{font-size:.75em;color:#7f8c8d;margin-left:4px}
+p.sum{margin-top:5px;font-size:.88em}
+p.impact{margin-top:5px;font-size:.85em;background:#fef9e7;border-radius:6px;padding:3px 10px}
+p.impact::before{content:"💡 代理店実務への影響: ";font-weight:bold}
+footer{margin-top:14px;border-top:2px solid var(--navy);padding-top:8px;font-size:.8em;color:#555}
+footer ul{margin:4px 0 6px 1.2em}
+a{color:#1a5ca8}
+.note{font-size:.75em;color:#888}
+.backnumber{margin-top:8px;font-size:.8em}
+@media print{
+ @page{size:A4;margin:10mm}
+ body{background:#fff;font-size:9pt}
+ .wrap{max-width:none;padding:0}
+ header{border-radius:6px;padding:8px 14px;margin-bottom:8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ header h1{font-size:1.15em}
+ article{box-shadow:none;border:1px solid #ddd;border-left-width:5px;padding:5px 10px;margin-bottom:5px;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ p.sum{font-size:8.5pt}
+ p.impact{font-size:8pt}
+ a{color:#222;text-decoration:none}
+ .backnumber{display:none}
+ footer{margin-top:8px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div>
+    <h1>📰 損害保険ニュースまとめ</h1>
+    <div class="sub">2026年12月21日(月)発行|毎朝6時更新・損保実務に効くニュースをA4一枚で</div>
+  </div>
+  <img class="avatar" src="img/editor.jpg" alt="編集人" onload="this.style.display='block'" onerror="this.remove()">
+</header>
+
+<article class="saigai">
+  <span class="cat">災害</span><h2><span class="icon">🌧️</span>後発地震警戒下 通常営業を継続</h2><span class="src">下野新聞社 2026/12/21</span>
+</article>
+
+<article class="saigai">
+  <span class="cat">災害</span><h2><span class="icon">🌧️</span>後発地震警戒下で営業 年末書き入れ時の観光地</h2><span class="src">聖教新聞 2026/12/21</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">料率</span><h2><span class="icon">📊</span>無事故でも保険料が上がる!? 自賠責＆任意保険の値上げで家計を直撃か</h2><span class="src">ベストカーWeb 2026/12/21</span>
+</article>
+
+<article class="kakusha">
+  <span class="cat">各社</span><h2><span class="icon">🏢</span>伊豆市地域協に寄付 あいおいニッセイ同和自動車研究所</h2><span class="src">静岡新聞DIGITAL 2026/12/21</span>
+</article>
+
+<article class="kakusha">
+  <span class="cat">各社</span><h2><span class="icon">🏢</span>【米ドル円】12月第4週の為替相場にインパクトを与える「重要な経済指標」【解説：東京海上アセットマネジメント】</h2><span class="src">ゴールドオンライン 2026/12/21</span>
+</article>
+
+<article class="kakusha">
+  <span class="cat">各社</span><h2><span class="icon">🏢</span>１０キロはタビタジェリ（三井住友海上）がトラック勝負制す 佐々木（積水化学）が３秒差２位 山陽女子ロードレース</h2><span class="src">山陽新聞 2026/12/20</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">料率</span><h2><span class="icon">📊</span>東京海上日動火災保険「超保険」の改定、電気的・機械的事故の特約は新規セット不可で自己負担額も変更に。2027年10月に築10年の家は付けられる？（LIMO）</h2><span class="src">Yahoo!ニュース 2026/12/20</span>
+</article>
+
+<footer>
+  <strong>出典一覧</strong>
+  <ul>
+    <li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3SEtDTF9pck52Q2RlRWRtSmNSUzVnUkNneDltRUR0NUFQM3RDUkNmOGFRbG5PQWFiTS1ZdE5YQ254aU0yVHhKclF6UjBQSEJPT2pBaXd6ZWRSQ1U?oc=5">後発地震警戒下 通常営業を継続(下野新聞社 2026/12/21)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE5qeDF1NWlZYXdWMTRiLTU5RWEtRnctbmp6RnE1Zl9oemFCd25ySTE5Sk1JWUZNQzR6N19nMEJSRUZWanlkd19tOEZWeVQ4TGlxTWItVGhrV3NNS3VGOW56TDVqSFhwOUVXUDZnU0YwOFBST29IUEtNeQ?oc=5">後発地震警戒下で営業 年末書き入れ時の観光地(聖教新聞 2026/12/21)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE42emg0bWwxcll0OVZ6ZHdKRlE4anBwdWxHa0Z4MHlFTzItUExJYWdYUS1iXzNDclVkSkNJYlJxblZMbFRwbUJuWXU0NkhmNTNtS0J5dG5NOA?oc=5">無事故でも保険料が上がる!? 自賠責＆任意保険の値上げで家計を直撃か(ベストカーWeb 2026/12/21)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Sb2xwSXdrNVEyVHdLQzVoei1OT1hZYUQ3Vk5BRDlsRmhUdEh4ejk2Q2dOeEIxTXMzTnN0aktmcmd6VVdxVjBqQk14bkRXUQ?oc=5">伊豆市地域協に寄付 あいおいニッセイ同和自動車研究所(静岡新聞DIGITAL 2026/12/21)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HbWVETk9xSnZ0V0xPS3VkcV9GeFZnR3NBRE9NaEc0MlNkSmxSek9STjRJcHlmZk9EbVh2WVFmeVFLd2lXTExnTjI5bzg4bjRNMGc?oc=5">【米ドル円】12月第4週の為替相場にインパクトを与える「重要な経済指標」【解説：東京海上アセットマネジメント】(ゴールドオンライン 2026/12/21)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IQUxHZG5vZVlTdVQ2aTJBMHIxTHNVMWswUU9EaE9ZdG5mQkZvZE9VVWxieHZ5NEZPbWRaQ08yTWx2YU1WR2tsTUU2cWJSVmdodWc?oc=5">１０キロはタビタジェリ（三井住友海上）がトラック勝負制す 佐々木（積水化学）が３秒差２位 山陽女子ロードレース(山陽新聞 2026/12/20)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1PMmNEUlZWbDM2WDlWbGk4dVRjUlZXNmQtUWh3b0NPM1pRQkJ3aU9Nb2hmejN3UFRFOWM4YzFWWDBDWDBUQ1NjckozMTNUSzk5aUZDY25pR2huQ2htRVNJdmFpWllIejNpSWp3ckJTU3BDNjkxYjFZYVJEQ0wydnc?oc=5">東京海上日動火災保険「超保険」の改定、電気的・機械的事故の特約は新規セット不可で自己負担額も変更に。2027年10月に築10年の家は付けられる？（LIMO）(Yahoo!ニュース 2026/12/20)</a></li>
+  </ul>
+  <p class="note">本ページは公開情報の自動収集・要約です。詳細は各出典をご確認ください。</p>
+  <div class="backnumber"><strong>バックナンバー</strong>
+    <ul>
+      <li><a href="sonpo-news-20261221.html">2026年12月21日号</a></li>
+      <li><a href="sonpo-news-20261220.html">2026年12月20日号</a></li>
+      <li><a href="sonpo-news-20261219.html">2026年12月19日号</a></li>
+      <li><a href="sonpo-news-20261218.html">2026年12月18日号</a></li>
+      <li><a href="sonpo-news-20261217.html">2026年12月17日号</a></li>
+      <li><a href="sonpo-news-20261216.html">2026年12月16日号</a></li>
+      <li><a href="sonpo-news-20261215.html">2026年12月15日号</a></li>
+      <li><a href="sonpo-news-20261214.html">2026年12月14日号</a></li>
+      <li><a href="sonpo-news-20261213.html">2026年12月13日号</a></li>
+      <li><a href="sonpo-news-20261212.html">2026年12月12日号</a></li>
+      <li><a href="sonpo-news-20261211.html">2026年12月11日号</a></li>
+      <li><a href="sonpo-news-20261210.html">2026年12月10日号</a></li>
+      <li><a href="sonpo-news-20261209.html">2026年12月9日号</a></li>
+      <li><a href="sonpo-news-20261208.html">2026年12月8日号</a></li>
+    </ul>
+  </div>
+  <p style="text-align:center;font-size:.85em;margin-top:10px;color:#7f8c8d"><a href="mailto:s-tsuji@universal-life.co.jp" style="color:#7f8c8d;text-decoration:none">大阪ＡＩ支社</a></p>
+</footer>
+
+</div>
+</body>
+</html>
