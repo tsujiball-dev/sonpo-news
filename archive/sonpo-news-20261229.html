@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>損害保険ニュースまとめ</title>
+<style>
+:root{--navy:#1a5276;--c-seido:#2471a3;--c-kakusha:#1e8449;--c-saigai:#c0392b;--c-shijo:#7d3c98;--c-dairiten:#b7770d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;background:#f6f8fa;color:#2c3e50;line-height:1.6}
+.wrap{max-width:800px;margin:0 auto;padding:20px 16px}
+header{background:linear-gradient(135deg,#1a5276,#2980b9);color:#fff;border-radius:12px;padding:16px 22px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+header h1{font-size:1.4em;letter-spacing:.04em}
+header .sub{font-size:.85em;opacity:.9}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:2px solid #fff;display:none}
+article{background:#fff;border-radius:10px;padding:12px 16px;margin-bottom:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);border-left:6px solid var(--c-seido)}
+article.saigai{border-left-color:var(--c-saigai)}
+article.kakusha{border-left-color:var(--c-kakusha)}
+article.shijo{border-left-color:var(--c-shijo)}
+article.dairiten{border-left-color:var(--c-dairiten)}
+.cat{display:inline-block;font-size:.72em;font-weight:bold;color:#fff;background:var(--c-seido);border-radius:20px;padding:2px 12px;margin-right:6px;vertical-align:middle}
+.saigai .cat{background:var(--c-saigai)}
+.kakusha .cat{background:var(--c-kakusha)}
+.shijo .cat{background:var(--c-shijo)}
+.dairiten .cat{background:var(--c-dairiten)}
+h2{font-size:1em;display:inline;vertical-align:middle}
+.icon{margin-right:4px}
+.src{font-size:.75em;color:#7f8c8d;margin-left:4px}
+p.sum{margin-top:5px;font-size:.88em}
+p.impact{margin-top:5px;font-size:.85em;background:#fef9e7;border-radius:6px;padding:3px 10px}
+p.impact::before{content:"💡 代理店実務への影響: ";font-weight:bold}
+footer{margin-top:14px;border-top:2px solid var(--navy);padding-top:8px;font-size:.8em;color:#555}
+footer ul{margin:4px 0 6px 1.2em}
+a{color:#1a5ca8}
+.note{font-size:.75em;color:#888}
+.backnumber{margin-top:8px;font-size:.8em}
+@media print{
+ @page{size:A4;margin:10mm}
+ body{background:#fff;font-size:9pt}
+ .wrap{max-width:none;padding:0}
+ header{border-radius:6px;padding:8px 14px;margin-bottom:8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ header h1{font-size:1.15em}
+ article{box-shadow:none;border:1px solid #ddd;border-left-width:5px;padding:5px 10px;margin-bottom:5px;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ p.sum{font-size:8.5pt}
+ p.impact{font-size:8pt}
+ a{color:#222;text-decoration:none}
+ .backnumber{display:none}
+ footer{margin-top:8px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div>
+    <h1>📰 損害保険ニュースまとめ</h1>
+    <div class="sub">2026年12月29日(火)発行|毎朝6時更新・損保実務に効くニュースをA4一枚で</div>
+  </div>
+  <img class="avatar" src="img/editor.jpg" alt="編集人" onload="this.style.display='block'" onerror="this.remove()">
+</header>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>YouWill、生保協会</h2><span class="src">ニコニコニュース 2026/12/29</span>
+</article>
+
+<article class="kakusha">
+  <span class="cat">各社</span><h2><span class="icon">🏢</span>東京海上･宇宙関連株式ファンド(為替ヘッジなし)【49311189】：基準価格・投資信託情報</h2><span class="src">Yahoo!ファイナンス 2026/12/29</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>韓国火災保険協会、サイバーリスク評価に参入検討</h2><span class="src">Chosunbiz 2026/12/29</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">料率</span><h2><span class="icon">📊</span>自動車保険料は1%下がるのに…整備工賃3.4%・塗装費17%値上げ「寝耳に水」</h2><span class="src">매일경제 2026/12/29</span>
+</article>
+
+<article class="kakusha">
+  <span class="cat">各社</span><h2><span class="icon">🏢</span>マイクロ会 銀座リプロ外科、東京海上日動システムズの社員向けウェビナーで永尾光一院長が講演（日本ネット経済新聞）</h2><span class="src">Yahoo!ニュース 2026/12/29</span>
+</article>
+
+<article>
+  <span class="cat">制度</span><h2><span class="icon">🏛️</span>金融庁・伊藤長官が語る、生保不祥事に「親会社含め原因究明」の真意…サイバー攻撃急増で経営トップは正解がない中での決断力を問われる</h2><span class="src">ダイヤモンド・オンライン 2026/12/29</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>名護市と連携し防災教育に意欲 ドコモ損保 小野社長</h2><span class="src">沖縄タイムス社 2026/12/29</span>
+</article>
+
+<footer>
+  <strong>出典一覧</strong>
+  <ul>
+    <li><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE1fVFBaLVB1Vkw0YnpCcHRDREtwQVZURDA0d0c1NVhxNUN5S1E2dzB2S3FLc2JucWw1V3pKTDNxSl90cERmWkt5TXRwMmNZVUZPX01mZW5Udlp0S1Qwejhhck03am9uQWlsanhJUy1lOV9uYUI0VVdVNWlIZw?oc=5">YouWill、生保協会(ニコニコニュース 2026/12/29)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nM1RKRURfQk5lNkRseTViaG1CQkphMjV4ZHJrZlg4QVQyV1VDdTJ2S2NOeThsUFFZQWpkckZvRWxBWVBsdllNRWRlT1VJOFNIaVRmYg?oc=5">東京海上･宇宙関連株式ファンド(為替ヘッジなし)【49311189】：基準価格・投資信託情報(Yahoo!ファイナンス 2026/12/29)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOS1ZJTjR2aVktckhiQnp0cUlvWUp5ZzNYenVaQ2F1M0NyRWdsUnlXM3Y0ZlQ2di1Nbkoxai1rLW1XOXJXcnFFUFRZRWl6S0cxY2xLSDNYQ0ItQmJVWEl2T2pRaHVUa0RBQ3RRM3ZYQU43VE1PaGlSVHRCQ3VlSnc2NdIBlAFBVV95cUxONkVXMlhTc19zUmZQNFJUckJMaWtqWGUxVmljNmhsQ1o4ZFE3d180NHRYYWc3MGN0cl9ZSjNiOUtxdDZldTRrcHlUYkNMX1N4MlVWTFc0RGgyaldkMEdCdDBuck5ZZVQ4Sk5Rd1U0NHZHZFlOSTJXajlac04tTDY4YUZQSE5SN1VmYTRLaTFMajRnS3Jx?oc=5">韓国火災保険協会、サイバーリスク評価に参入検討(Chosunbiz 2026/12/29)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9waU5KM21jSGtxZ25oaHJLUGlocXNMSXZiMWhUZVpuajV3eG1JX1VKdExSVXRxX3ZET0pBbDFZaVJ2c2hxOVVkQWRESFl0V0NaUWc?oc=5">自動車保険料は1%下がるのに…整備工賃3.4%・塗装費17%値上げ「寝耳に水」(매일경제 2026/12/29)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE50SDZrNmtpZi1RSTdBWlp6NTVIblRfb0RRdmpMenRzLTZROVJnTTRvTFJ5c0hQaENWaE9VdG9ud0xtUV9BMGIzWmRDUmVNUmQzWFBJb1Z4UTJMeHZldTFIX01tdmM2NVUxT1BfQ3FyY0loeWpTVExKenAzRWNERFk?oc=5">マイクロ会 銀座リプロ外科、東京海上日動システムズの社員向けウェビナーで永尾光一院長が講演（日本ネット経済新聞）(Yahoo!ニュース 2026/12/29)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTWW52TUI0RkxETkN0ekN2NlV4RDg0TzVFZmdVaFhSMmkzdks4VzdYVDVhWDlIQUhodE13THlwdVg1UlNfSXdUWjVfM0U?oc=5">金融庁・伊藤長官が語る、生保不祥事に「親会社含め原因究明」の真意…サイバー攻撃急増で経営トップは正解がない中での決断力を問われる(ダイヤモンド・オンライン 2026/12/29)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zX3R2RmtDeUl5T25YdmVUQ1N0VFNSVzk0bjAzVlVxRTBiaG9tejJRNFBxa2xiclFHR2F5ZE0wX2pCWEllSjNmVlJBMFM5WkQyanFZa01zd25VelpTSFE?oc=5">名護市と連携し防災教育に意欲 ドコモ損保 小野社長(沖縄タイムス社 2026/12/29)</a></li>
+  </ul>
+  <p class="note">本ページは公開情報の自動収集・要約です。詳細は各出典をご確認ください。</p>
+  <div class="backnumber"><strong>バックナンバー</strong>
+    <ul>
+      <li><a href="sonpo-news-20261229.html">2026年12月29日号</a></li>
+      <li><a href="sonpo-news-20261228.html">2026年12月28日号</a></li>
+      <li><a href="sonpo-news-20261227.html">2026年12月27日号</a></li>
+      <li><a href="sonpo-news-20261226.html">2026年12月26日号</a></li>
+      <li><a href="sonpo-news-20261225.html">2026年12月25日号</a></li>
+      <li><a href="sonpo-news-20261224.html">2026年12月24日号</a></li>
+      <li><a href="sonpo-news-20261223.html">2026年12月23日号</a></li>
+      <li><a href="sonpo-news-20261222.html">2026年12月22日号</a></li>
+      <li><a href="sonpo-news-20261221.html">2026年12月21日号</a></li>
+      <li><a href="sonpo-news-20261220.html">2026年12月20日号</a></li>
+      <li><a href="sonpo-news-20261219.html">2026年12月19日号</a></li>
+      <li><a href="sonpo-news-20261218.html">2026年12月18日号</a></li>
+      <li><a href="sonpo-news-20261217.html">2026年12月17日号</a></li>
+      <li><a href="sonpo-news-20261216.html">2026年12月16日号</a></li>
+    </ul>
+  </div>
+  <p style="text-align:center;font-size:.85em;margin-top:10px;color:#7f8c8d"><a href="mailto:s-tsuji@universal-life.co.jp" style="color:#7f8c8d;text-decoration:none">大阪ＡＩ支社</a></p>
+</footer>
+
+</div>
+</body>
+</html>
