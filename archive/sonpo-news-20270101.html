@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>損害保険ニュースまとめ</title>
+<style>
+:root{--navy:#1a5276;--c-seido:#2471a3;--c-kakusha:#1e8449;--c-saigai:#c0392b;--c-shijo:#7d3c98;--c-dairiten:#b7770d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;background:#f6f8fa;color:#2c3e50;line-height:1.6}
+.wrap{max-width:800px;margin:0 auto;padding:20px 16px}
+header{background:linear-gradient(135deg,#1a5276,#2980b9);color:#fff;border-radius:12px;padding:16px 22px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+header h1{font-size:1.4em;letter-spacing:.04em}
+header .sub{font-size:.85em;opacity:.9}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:2px solid #fff;display:none}
+article{background:#fff;border-radius:10px;padding:12px 16px;margin-bottom:10px;box-shadow:0 1px 4px rgba(0,0,0,.08);border-left:6px solid var(--c-seido)}
+article.saigai{border-left-color:var(--c-saigai)}
+article.kakusha{border-left-color:var(--c-kakusha)}
+article.shijo{border-left-color:var(--c-shijo)}
+article.dairiten{border-left-color:var(--c-dairiten)}
+.cat{display:inline-block;font-size:.72em;font-weight:bold;color:#fff;background:var(--c-seido);border-radius:20px;padding:2px 12px;margin-right:6px;vertical-align:middle}
+.saigai .cat{background:var(--c-saigai)}
+.kakusha .cat{background:var(--c-kakusha)}
+.shijo .cat{background:var(--c-shijo)}
+.dairiten .cat{background:var(--c-dairiten)}
+h2{font-size:1em;display:inline;vertical-align:middle}
+.icon{margin-right:4px}
+.src{font-size:.75em;color:#7f8c8d;margin-left:4px}
+p.sum{margin-top:5px;font-size:.88em}
+p.impact{margin-top:5px;font-size:.85em;background:#fef9e7;border-radius:6px;padding:3px 10px}
+p.impact::before{content:"💡 代理店実務への影響: ";font-weight:bold}
+footer{margin-top:14px;border-top:2px solid var(--navy);padding-top:8px;font-size:.8em;color:#555}
+footer ul{margin:4px 0 6px 1.2em}
+a{color:#1a5ca8}
+.note{font-size:.75em;color:#888}
+.backnumber{margin-top:8px;font-size:.8em}
+@media print{
+ @page{size:A4;margin:10mm}
+ body{background:#fff;font-size:9pt}
+ .wrap{max-width:none;padding:0}
+ header{border-radius:6px;padding:8px 14px;margin-bottom:8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ header h1{font-size:1.15em}
+ article{box-shadow:none;border:1px solid #ddd;border-left-width:5px;padding:5px 10px;margin-bottom:5px;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ p.sum{font-size:8.5pt}
+ p.impact{font-size:8pt}
+ a{color:#222;text-decoration:none}
+ .backnumber{display:none}
+ footer{margin-top:8px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div>
+    <h1>📰 損害保険ニュースまとめ</h1>
+    <div class="sub">2027年1月1日(金)発行|毎朝6時更新・損保実務に効くニュースをA4一枚で</div>
+  </div>
+  <img class="avatar" src="img/editor.jpg" alt="編集人" onload="this.style.display='block'" onerror="this.remove()">
+</header>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>「恐怖！」事故の相手が無保険！ 過失ゼロでも修理代は自腹に!?【自動車保険】</h2><span class="src">Infoseek 2027/01/01</span>
+</article>
+
+<article class="kakusha">
+  <span class="cat">各社</span><h2><span class="icon">🏢</span>出向者が情報持ち出し＝中小生保でもまん延か―三井住友海上プライマリー生命</h2><span class="src">リスク対策.com 2027/01/01</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>不確実性の時代を切り拓くレジリエンス経営の条件とは</h2><span class="src">AIG損害保険株式会社 2027/01/01</span>
+</article>
+
+<article class="dairiten">
+  <span class="cat">代理店</span><h2><span class="icon">🔍</span>東京海上ＨＤ、代理店に「ＡＩエージェント」３月までに導入方針（読売新聞オンライン）</h2><span class="src">Yahoo!ニュース 2027/01/01</span>
+</article>
+
+<article class="shijo">
+  <span class="cat">市場</span><h2><span class="icon">📈</span>経済プラス：サイバー対策は中小企業取引で死活問題に？損保各社が対策支援</h2><span class="src">毎日新聞 2027/01/01</span>
+</article>
+
+<article class="kakusha">
+  <span class="cat">各社</span><h2><span class="icon">🏢</span>デジタルデータソリューションが、あいおいニッセイ同和損害保険株式会社主催のサイバーセキュリティ対策セミナーに出演</h2><span class="src">PR TIMES 2027/01/01</span>
+</article>
+
+<article class="dairiten">
+  <span class="cat">代理店</span><h2><span class="icon">🔍</span>東京海上、顧客や代理店への対応にAIエージェント 27年にも</h2><span class="src">日本経済新聞 2027/01/01</span>
+</article>
+
+<footer>
+  <strong>出典一覧</strong>
+  <ul>
+    <li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE83YWFwZGdyWDNYRWtWTkY2M2tJUGEycE9PSko4ODlhVEpBVlVobUtDR05oa1VLa1h5cWpaSTgxOGNnUnlWYVkteXhFZGhGVUViSFFjUm9qWW0tMV81bklCOGNnbEp6ZmhY?oc=5">「恐怖！」事故の相手が無保険！ 過失ゼロでも修理代は自腹に!?【自動車保険】(Infoseek 2027/01/01)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hQ05RcEJzNHpZNzhYZ0ZuX2VVVGhzWmFlTFgzVk1tVklLSEV0TkthTWhrWHB4NEttVHVoYlhZOEtTeTRkVnBjUFFydEZhQ1VkSW9JWXZDZHhvb0lvWmc?oc=5">出向者が情報持ち出し＝中小生保でもまん延か―三井住友海上プライマリー生命(リスク対策.com 2027/01/01)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE83cFJGanhDR1JaT2ZjblRvRncwZ0RZcDBYQTdJVEJyT3JoTGk1UFY0SlVIaWFuVDBmdEFHNnUxRWZ5M01ucTJlbHlRbEh5bWZmSndrZTlqZkgxN2c?oc=5">不確実性の時代を切り拓くレジリエンス経営の条件とは(AIG損害保険株式会社 2027/01/01)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1xMTBFQ3NpUk9UUUJMT0lMaG5oU2hiU1VpaUxiYlRCM1FuTVk0bnpfUDF2ZjJCWTIwVTFyZjJUdlZEaDl3ZlYzTU05bEdydkxyZmhOcmdPbXExazZZdHl2OC1iOHE0Y2NPV21DaDNaUW0zVUVOTU55S2hLUHF3R0k?oc=5">東京海上ＨＤ、代理店に「ＡＩエージェント」３月までに導入方針（読売新聞オンライン）(Yahoo!ニュース 2027/01/01)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXX2RVUnF0d2hqWG50UWdJM1dwaVJRdUVyQTRtRWpkNDZlME1VeGJObEZsNDJRb3hNRHkwY2xkdFpBZlJ0T1pvcDU1U3JMY0JmOXRjZC14X2hDeGNCeEdBUV9LVlpaMEx0?oc=5">経済プラス：サイバー対策は中小企業取引で死活問題に？損保各社が対策支援(毎日新聞 2027/01/01)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE84bTUwckcxdk9ybjJzd0xBWjZOd1NxLUxsWFJTOHpBa2RLUkV5UE1XbkNKZ2ExMW9OSE9fXzJsamduMmFqRXdiYmlvbndXam5lVkNyVHhhdTBBNV9hUmVwVnRCaFkxMHRmdG5V?oc=5">デジタルデータソリューションが、あいおいニッセイ同和損害保険株式会社主催のサイバーセキュリティ対策セミナーに出演(PR TIMES 2027/01/01)</a></li>
+    <li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5EVS1NX01NaGhwV201NUVTNFZsQUU5WWt1ekV1SFZGLW9tWjlFYllQSDRVVUVGRzdsckdpeGZVTmpwNjRmZnVzSjJ5ZzctQmlkZjZUcmtjQ2xpQ0UxTlk1VEQwVTJPSk1xQzJDcA?oc=5">東京海上、顧客や代理店への対応にAIエージェント 27年にも(日本経済新聞 2027/01/01)</a></li>
+  </ul>
+  <p class="note">本ページは公開情報の自動収集・要約です。詳細は各出典をご確認ください。</p>
+  <div class="backnumber"><strong>バックナンバー</strong>
+    <ul>
+      <li><a href="sonpo-news-20270101.html">2027年1月1日号</a></li>
+      <li><a href="sonpo-news-20261231.html">2026年12月31日号</a></li>
+      <li><a href="sonpo-news-20261230.html">2026年12月30日号</a></li>
+      <li><a href="sonpo-news-20261229.html">2026年12月29日号</a></li>
+      <li><a href="sonpo-news-20261228.html">2026年12月28日号</a></li>
+      <li><a href="sonpo-news-20261227.html">2026年12月27日号</a></li>
+      <li><a href="sonpo-news-20261226.html">2026年12月26日号</a></li>
+      <li><a href="sonpo-news-20261225.html">2026年12月25日号</a></li>
+      <li><a href="sonpo-news-20261224.html">2026年12月24日号</a></li>
+      <li><a href="sonpo-news-20261223.html">2026年12月23日号</a></li>
+      <li><a href="sonpo-news-20261222.html">2026年12月22日号</a></li>
+      <li><a href="sonpo-news-20261221.html">2026年12月21日号</a></li>
+      <li><a href="sonpo-news-20261220.html">2026年12月20日号</a></li>
+      <li><a href="sonpo-news-20261219.html">2026年12月19日号</a></li>
+    </ul>
+  </div>
+  <p style="text-align:center;font-size:.85em;margin-top:10px;color:#7f8c8d"><a href="mailto:s-tsuji@universal-life.co.jp" style="color:#7f8c8d;text-decoration:none">大阪ＡＩ支社</a></p>
+</footer>
+
+</div>
+</body>
+</html>
